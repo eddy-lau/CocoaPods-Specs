@@ -1,0 +1,30 @@
+{
+  "name": "CDBStoreCloud",
+  "version": "1.0.3",
+  "summary": "Cloud sync layer (RTDB manifest observer + Storage fetch-on-read) for CDBStore.",
+  "description": "Watches the CDB content manifest in RTDB and keeps the app-group content\ncache warm for CDBStore. Consumed by the app target only.",
+  "homepage": "https://github.com/eddy-lau/CDBStore",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "eddy-lau": "eddie@touchutility.com"
+  },
+  "source": {
+    "git": "https://github.com/eddy-lau/CDBStore.git",
+    "tag": "cloud-1.0.3"
+  },
+  "platforms": {
+    "ios": "16.0"
+  },
+  "swift_versions": "5.0",
+  "source_files": "CDBStore/Classes/Cloud/**/*",
+  "dependencies": {
+    "CDBStore": [],
+    "Firebase/Database": [],
+    "Firebase/Storage": [],
+    "Firebase/Auth": []
+  },
+  "swift_version": "5.0"
+}
